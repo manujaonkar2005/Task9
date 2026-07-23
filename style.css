@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f5f7fa;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+    color:#555;
+}
+
+.cta-btn{
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+
+    /* Smooth Animation */
+    transition:all 0.3s ease;
+}
+
+/* Hover Effect */
+.cta-btn:hover{
+    transform:scale(1.15) rotate(-5deg);
+    box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
